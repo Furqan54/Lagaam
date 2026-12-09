@@ -60,9 +60,9 @@ export default function Support() {
                   <ul>
                     {t.perks.map((p) => <li key={p}><Icon name="check" /><span>{p}</span></li>)}
                   </ul>
-                  <a className={`btn ${t.top ? 'btn-primary' : 'btn-secondary'}`} href={CHANNEL.patreon} {...external}>
-                    Join on Patreon <span className="icon-up"><Icon name="up" /></span>
-                  </a>
+                  <span className={`btn ${t.top ? 'btn-primary' : 'btn-secondary'}`} aria-disabled="true" style={{ opacity: 0.6, cursor: 'not-allowed', pointerEvents: 'none' }}>
+                    Coming soon
+                  </span>
                 </TiltCard>
               </Reveal>
             ))}
